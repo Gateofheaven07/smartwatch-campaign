@@ -668,7 +668,7 @@ Beberapa pengembangan yang dapat dilakukan:
 Project dibuat untuk pembelajaran:
 
 ```text
-Marketing Analytics & Customer Prediction
+Taufik Ramlan Alfiansyah
 ```
 
 menggunakan workflow end-to-end data analyst & machine learning project.
